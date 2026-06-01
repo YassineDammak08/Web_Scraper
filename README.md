@@ -132,7 +132,7 @@ All errors bubble up through the custom exception hierarchy and are caught once 
 
 **1 — Clone the repository**
 ```bash
-git clone https://github.com/your-username/web_scraper.git
+git clone https://github.com/YassineDammak08/Web_Scraper.git
 cd web_scraper
 ```
 
